@@ -197,5 +197,4 @@ This project was developed as part of a training exercise to practice:
 
 Abd0id
 
-```
 
