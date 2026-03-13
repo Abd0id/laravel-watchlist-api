@@ -1,4 +1,4 @@
-# 🎬 WatchList API
+# WatchList API
 
 A secure REST API for managing a personal movie watchlist built with Laravel.  
 Users can register, authenticate, add movies, and organize them into custom lists.
@@ -7,7 +7,7 @@ This project demonstrates authentication, REST API design, and access control us
 
 ---
 
-## 🚀 Features
+## Features
 
 ### Authentication
 Authentication is handled using Laravel Sanctum.
@@ -55,7 +55,7 @@ POST /api/lists/{id}/movies → Add movies to a list
 
 ---
 
-## 🔒 Security
+## Security
 
 Access control is implemented using Laravel Policies.
 
@@ -71,7 +71,7 @@ Authentication tokens are issued via Laravel Sanctum.
 
 ---
 
-## 🧪 API Testing
+## API Testing
 
 The API can be tested using Postman.
 
@@ -88,7 +88,7 @@ Authorization: Bearer {token}
 
 ---
 
-## 📚 API Documentation
+## API Documentation
 
 API documentation is available using:
 
@@ -105,7 +105,7 @@ The documentation includes:
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 - PHP
 - Laravel
@@ -116,7 +116,7 @@ The documentation includes:
 
 ---
 
-## 🗄 Database Structure
+## Database Structure
 
 Main tables:
 
@@ -141,7 +141,7 @@ List
 
 ---
 
-## ⚙ Installation
+## Installation
 
 Clone the repository:
 
@@ -181,7 +181,7 @@ php artisan serve
 
 ---
 
-## 🎯 Project Goal
+## Project Goal
 
 This project was developed as part of a training exercise to practice:
 
@@ -193,7 +193,7 @@ This project was developed as part of a training exercise to practice:
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 Abd0id
 
